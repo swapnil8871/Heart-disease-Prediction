@@ -1,0 +1,81 @@
+{
+  "model_name": "Logistic Regression",
+  "feature_columns": [
+    "age",
+    "sex",
+    "trestbps",
+    "chol",
+    "thalach"
+  ],
+  "target_column": "target",
+  "dataset": {
+    "initial_rows": 303,
+    "cleaned_rows": 303,
+    "duplicates_removed": 0,
+    "missing_values": {
+      "age": 0,
+      "sex": 0,
+      "trestbps": 0,
+      "chol": 0,
+      "thalach": 0,
+      "target": 0
+    },
+    "train_rows": 242,
+    "test_rows": 61,
+    "class_counts": {
+      "negative_0": 164,
+      "positive_1": 139
+    }
+  },
+  "metrics": {
+    "accuracy": 0.6885245901639344,
+    "precision": 0.6956521739130435,
+    "recall": 0.5714285714285714,
+    "f1_score": 0.6274509803921569
+  },
+  "confusion_matrix": [
+    [
+      26,
+      7
+    ],
+    [
+      12,
+      16
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.6842105263157895,
+      "recall": 0.7878787878787878,
+      "f1-score": 0.7323943661971831,
+      "support": 33.0
+    },
+    "1": {
+      "precision": 0.6956521739130435,
+      "recall": 0.5714285714285714,
+      "f1-score": 0.6274509803921569,
+      "support": 28.0
+    },
+    "accuracy": 0.6885245901639344,
+    "macro avg": {
+      "precision": 0.6899313501144164,
+      "recall": 0.6796536796536796,
+      "f1-score": 0.6799226732946699,
+      "support": 61.0
+    },
+    "weighted avg": {
+      "precision": 0.6894624301309226,
+      "recall": 0.6885245901639344,
+      "f1-score": 0.6842236317293023,
+      "support": 61.0
+    }
+  },
+  "coefficients": {
+    "age": 0.1466166504707459,
+    "sex": 0.8582824763458976,
+    "trestbps": 0.2837559189291426,
+    "chol": 0.3286448501880674,
+    "thalach": -0.9760933032727529
+  },
+  "intercept": -0.2240340966769176
+}
